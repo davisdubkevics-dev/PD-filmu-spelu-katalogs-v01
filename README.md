@@ -8,7 +8,7 @@ Galvenā repozitorija
 - **Izvēlētais variants: Abi**
 
 ## Plānotie uzlabojumi
-- TODO: pievieno savas 2–3 plānotās funkcijas.
+- TODO: funkcija
 
 ## Kā palaist?
 TODO: pievieno īsu lietotāja ceļvedi.
