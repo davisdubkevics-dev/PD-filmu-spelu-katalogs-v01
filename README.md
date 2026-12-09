@@ -13,10 +13,10 @@ Galvenā repozitorija
 - Ievades datu pārbaude (validācija) un modernāks izskats (Combobox, Frame)
 
 ## Kā palaist?
-Atver termināli un palaid komandu: python katalogs_gui.py
+TODO: Atver termināli un palaid komandu: python katalogs_gui.py
 
 ## MI rīku izmantošana
-Izmantos gemini, lai izprastu kā uzdevumu darīt!
+TODO: norādi, kam izmantoji MI rīkus projekta gaitā.
 
 ## Licence
-- Nav norādīta.
+Nav norādīta.
