@@ -4,17 +4,19 @@ Vienkārša Python programma filmu un datorspēļu pierakstīšanai.
 Galvenā repozitorija
 
 ## Autors un variants
-- **Autors: Oto Jauja**
-- **Izvēlētais variants: Abi**
+- **Autors: Dāvis Dubkevičs 11.B**
+- **Izvēlētais variants: B**
 
 ## Plānotie uzlabojumi
-- TODO: funkcija
+- Ierakstu dzēšana no saraksta ar apstiprinājuma logu (messagebox)
+- Ierakstu filtrēšana (rādīt tikai plānotos darbus ar Checkbutton)
+- Ievades datu pārbaude (validācija) un modernāks izskats (Combobox, Frame)
 
 ## Kā palaist?
-TODO: pievieno īsu lietotāja ceļvedi.
+Atver termināli un palaid komandu: python katalogs_gui.py
 
 ## MI rīku izmantošana
-TODO: norādi, kam izmantoji MI rīkus projekta gaitā.
+Izmantos gemini, lai izprastu kā uzdevumu darīt!
 
 ## Licence
-Nav norādīta.
+- Nav norādīta.
